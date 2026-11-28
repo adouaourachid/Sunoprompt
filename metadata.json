@@ -1,0 +1,6 @@
+{
+  "name": "قافية | مولّد كلمات الأغاني وبرومبت Suno",
+  "description": "استوديو عربي لتحويل الأغاني المرفقة إلى نص وتوليد كلمات أغاني أصلية مع برومبت Style جاهز لمنصة Suno.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
